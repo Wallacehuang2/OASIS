@@ -17,7 +17,6 @@ y_test = np.array([0, 1, 0])
 model = lgb.LGBMClassifier(num_leaves=3, min_child_samples=1, min_data_in_leaf=1)
 model.fit(X_train, y_train)
 
-
 def test_model_accuracy():
     predictions = model.predict(X_test)
     accuracy = accuracy_score(y_test, predictions)

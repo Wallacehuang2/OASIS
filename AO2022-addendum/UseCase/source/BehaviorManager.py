@@ -450,7 +450,7 @@ class BehaviorManager:
         # create, add, and connect the task input parameters
         if outputs:
             for output in outputs:
-                outputName = self.addTaskFormalOutputToPlanTask(task, output[0], output[1], output[2])
+                self.addTaskFormalOutputToPlanTask(task, output[0], output[1], output[2])
         return
 
     def getTemplateOntology(self):

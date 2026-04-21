@@ -249,6 +249,8 @@ jobs:
   report:
     name: 📋 Consolidated Security Report
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     needs:
       - dependency-audit
       - sast

@@ -166,6 +166,6 @@ b.addObjPropAssertion(ontology, namespace+"swbtoken217-pf-001", ether_namespace+
 b.addObjPropAssertion(ontology, activity, ether_namespace+"hasEthereumTokenFeatureModificationResult", namespace+"swbtoken217-pf-001")
 
 #saving
-file = open("ontologies/swb-example.owl", "w")
-file.write(ontology.serialize(format='xml'))
+with open("ontologies/swb-example.owl", "w") as file:
+    file.write(ontology.serialize(format='xml'))
 

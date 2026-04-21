@@ -292,6 +292,7 @@ jobs:
   escalate:
     name: 📢 Board Escalation
     runs-on: ubuntu-latest
+    permissions: {}
     needs:
       - dependency-audit
       - sast

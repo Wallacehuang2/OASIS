@@ -35,7 +35,7 @@ class BehaviorManager:
 
 
     def startOntology(self, shortName, url, namespace, graph, pos, toimport):
-        if pos==None:
+        if pos is None:
            nwpos=len(self.ontoMap)
            self.ontologies.append(None)
         else:
